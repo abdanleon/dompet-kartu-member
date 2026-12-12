@@ -37,6 +37,11 @@ const navTopBtn = document.querySelector('.nav-top');
 const cardMenuModal = document.getElementById('cardMenuModal');
 const closeCardMenuBtn = document.getElementById('closeCardMenuBtn');
 const menuCardTitle = document.getElementById('menuCardTitle');
+const menuPreviewCardBox = document.getElementById('menuPreviewCardBox');
+const menuPreviewName = document.getElementById('menuPreviewName');
+const menuPreviewCategory = document.getElementById('menuPreviewCategory');
+const menuPreviewBarcodeSvg = document.getElementById('menuPreviewBarcodeSvg');
+const menuPreviewBarcodeFallback = document.getElementById('menuPreviewBarcodeFallback');
 const zoomBarcodeBtn = document.getElementById('zoomBarcodeBtn');
 const copyNumberBtn = document.getElementById('copyNumberBtn');
 const copyNumberLabel = document.getElementById('copyNumberLabel');
@@ -289,6 +294,18 @@ function renderBarcode(svgEl, fallbackEl, number) {
     }
 }
 
+// Render pratinjau kartu aktif di dalam Menu Kartu
+function renderMenuCardPreview(cardBox) {
+    if (!cardBox) return;
+    const name = cardBox.querySelector('.name').textContent.trim();
+    const category = cardBox.querySelector('.category').textContent.trim();
+    const number = (cardBox.querySelector('svg.code').dataset.value || '').trim();
+
+    menuPreviewName.textContent = name;
+    menuPreviewCategory.textContent = category;
+    renderBarcode(menuPreviewBarcodeSvg, menuPreviewBarcodeFallback, number);
+}
+
 // Render barcode besar ke layar penuh putih
 function renderFullscreenBarcode(number) {
     zoomedBarcodeSvg.innerHTML = '';
@@ -421,14 +438,19 @@ function closeBarcodeFullscreen() {
 
 closeBarcodeFullscreenBtn.addEventListener('click', closeBarcodeFullscreen);
 
-// Tombol Perbesar Barcode di Menu Kartu
-zoomBarcodeBtn.addEventListener('click', function() {
+function openFullscreenForActiveCard() {
     if (!activeCard) return;
     const number = (activeCard.querySelector('svg.code').dataset.value || '').trim();
     closeCardMenuModal();
     renderFullscreenBarcode(number);
     barcodeFullscreen.classList.add('active');
-});
+}
+
+// Klik pratinjau kartu di menu -> perbesar barcode
+menuPreviewCardBox.addEventListener('click', openFullscreenForActiveCard);
+
+// Tombol Perbesar Barcode di Menu Kartu
+zoomBarcodeBtn.addEventListener('click', openFullscreenForActiveCard);
 
 // Tombol Salin Nomor di Menu Kartu
 copyNumberBtn.addEventListener('click', async function() {
@@ -503,7 +525,8 @@ cardContainer.addEventListener('click', function(e) {
     cardBox.classList.remove('search-match');
     activeCard = cardBox;
     resetCopyButtonLabel();
-    menuCardTitle.textContent = cardBox.querySelector('.name').textContent.trim();
+    menuCardTitle.textContent = 'Menu Kartu';
+    renderMenuCardPreview(cardBox);
     cardMenuModal.classList.add('active');
 });
 
