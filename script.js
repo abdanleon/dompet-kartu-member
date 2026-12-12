@@ -4,8 +4,8 @@ const DEFAULT_OWNER_NAME = 'tamu';
 const DEFAULT_CARDS = [
     {
         name: 'Edit Kartu Pertamamu',
-        category: 'Klik Disini',
-        number: '12345678910'
+        category: 'Kategori',
+        number: '123456789'
     }
 ];
 
