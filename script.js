@@ -5,7 +5,7 @@ const DEFAULT_CARDS = [
     {
         name: 'Edit Kartu Pertamamu',
         category: 'Kategori',
-        number: '123456789'
+        number: '12345678910'
     }
 ];
 
