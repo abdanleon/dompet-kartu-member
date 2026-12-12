@@ -45,10 +45,20 @@
 <div class="modal-overlay menu-sheet-overlay" id="cardMenuModal">
     <div class="modal-box menu-sheet-box">
         <div class="modal-header">
-            <h2 id="menuCardTitle">Nama Kartu</h2>
+            <h2 id="menuCardTitle">Menu Kartu</h2>
             <button type="button" class="close-btn" id="closeCardMenuBtn" title="Tutup">
                 <i class="bi bi-x-lg"></i>
             </button>
+        </div>
+        <div class="menu-card-preview" id="menuCardPreview">
+            <div class="card-box" id="menuPreviewCardBox" title="Klik untuk perbesar barcode">
+                <div class="name" id="menuPreviewName"></div>
+                <div class="category" id="menuPreviewCategory"></div>
+                <div class="barcode-wrap">
+                    <svg class="code" id="menuPreviewBarcodeSvg"></svg>
+                    <div class="number-fallback" id="menuPreviewBarcodeFallback"></div>
+                </div>
+            </div>
         </div>
         <div class="menu-list">
             <button type="button" class="menu-action-btn" id="zoomBarcodeBtn">
@@ -99,7 +109,6 @@
                 <select id="cardCategory" required>
                     <option value="" disabled selected>Pilih Kategori</option>
                     <option value="Ritel & Toko">Ritel & Toko</option>
-					<option value="Bank">Bank</option>
                     <option value="Kuliner">Kuliner</option>
                     <option value="Kesehatan">Kesehatan</option>
                     <option value="Olahraga">Olahraga</option>
@@ -192,7 +201,7 @@
                 <li>Data pribadi aman, seperti nomor kartu dan nama dompet, data hanya disimpan di Browser (peramban web).</li>
                 <li>Kami tidak menyimpan data pengguna, aplikasi berjalan 100% di Browser.</li>
                 <li>Data tidak akan hilang meski Tab Halaman ditutup atau keluar dari Aplikasi Browser.</li>
-                <li>Data bisa hilang jika pengguna menghapus History atau Cache Browser, menggunakan mode penyamaran (Incognito), menggunakan Browser yang berbeda, dan mencopot aplikasi Browser.</li>
+                <li>Data bisa hilang jika Anda menghapus History atau Cache Browser, menggunakan mode penyamaran (Incognito), menggunakan Browser yang berbeda, dan mencopot aplikasi Browser.</li>
                 <li>Seluruh data merupakan tanggung jawab pengguna, kami tidak bertanggung jawab atas kehilangan atau kerusakan data akibat kelalaian pengguna.</li>
             </ul>
 
@@ -206,7 +215,7 @@
 
 <div class="footer">
 	<p>Baca <span>S&K</span> sebelum menggunakan aplikasi ini.</p>
-	<p>Dibuat oleh <a href="https://abdanleon.blogspot.com/" target="_blank">Abdan Leon</a> dan Google Gemini &#8226; <a href="https://github.com/abdanleon/dompet-kartu-member" target="_blank">Lihat Github</a></p>
+	<p>Dibuat oleh <a href="https://abdanleon.blogspot.com/" target="_blank">Abdan Leon</a> & Google Gemini &#8226; <a href="https://github.com/abdanleon/dompet-kartu-member" target="_blank">Lihat Github</a></p>
 </div>
 <script src="./script.js"></script>
 </body>
