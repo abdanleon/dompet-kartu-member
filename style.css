@@ -33,7 +33,7 @@ h1, h2, h3, p {margin: 0;}
 .card .card-box .name {text-transform: uppercase; font-weight: bold; margin: 0 0 2px;}
 .card .card-box .category {font-size: 0.8rem; margin: 0 0 24px;}
 .card .card-box .barcode-wrap {display: flex; flex-direction: column; align-items: flex-end;}
-.card .card-box svg.code {display: block; max-width: 100%; height: auto; background: #fff; padding: 5px 0 0; border-radius: 8px;}
+.card .card-box svg.code {display: block; max-width: 100%; height: auto; background: #fff; padding: 5px 0 0;}
 .card .card-box .number-fallback {font-size: 1.2rem; text-align: right; margin-top: 4px;}
 
 /* Pop-up Modal */
@@ -66,10 +66,18 @@ h1, h2, h3, p {margin: 0;}
 /* Card Menu */
 .menu-sheet-overlay {align-items: flex-end; justify-content: center; padding: 0;}
 .menu-sheet-box {width: 100%; max-width: 420px; border-radius: 20px 20px 0 0; padding: 20px 20px 25px; animation: sheetUp 0.2s ease-out;}
-.menu-sheet-box .modal-header {margin-bottom: 5px;}
-.menu-sheet-box .modal-header h2 {text-transform: uppercase; font-size: 1rem; letter-spacing: 0.02em; padding-right: 12px;}
+.menu-sheet-box .modal-header {margin-bottom: 12px;}
+.menu-sheet-box .modal-header h2 {font-size: 1.15rem; font-weight: 700; padding-right: 12px;}
+.menu-card-preview {margin-bottom: 6px;}
+.menu-card-preview .card-box {max-width: 100%; background: #fff; border: 1px solid #bbb; border-radius: 15px; padding: 18px 15px 16px; cursor: pointer; transition: border-color 0.2s ease;}
+.menu-card-preview .card-box:hover {border-color: #111;}
+.menu-card-preview .card-box .name {text-transform: uppercase; font-weight: bold; margin: 0 0 2px;}
+.menu-card-preview .card-box .category {font-size: 0.8rem; margin: 0 0 18px;}
+.menu-card-preview .card-box .barcode-wrap {display: flex; flex-direction: column; align-items: flex-end;}
+.menu-card-preview .card-box svg.code {display: block; max-width: 100%; height: auto; background: #fff; padding: 5px 0 0;}
+.menu-card-preview .card-box .number-fallback {font-size: 1.2rem; text-align: right; margin-top: 4px;}
 .menu-list {display: flex; flex-direction: column;}
-.menu-action-btn {width: 100%; background: none; font-weight: bold; font-size: 0.9rem; padding: 15px 0; border-bottom: 1px dashed #bbb; display: flex; align-items: center; justify-content: flex-start; gap: 10px; text-align: left; transition: opacity 0.2s, background 0.2s;}
+.menu-action-btn {width: 100%; background: none; color: #111; font-weight: bold; font-size: 0.9rem; padding: 15px 0; border-bottom: 1px dashed #bbb; display: flex; align-items: center; justify-content: flex-start; gap: 10px; text-align: left; transition: opacity 0.2s, background 0.2s;}
 .menu-action-btn:last-child {padding: 15px 0 0; border-bottom: none;}
 .menu-action-btn .bi {font-size: 1.2rem; flex-shrink: 0;}
 .menu-action-btn:hover {opacity: 0.8;}
@@ -89,4 +97,4 @@ h1, h2, h3, p {margin: 0;}
 
 /* Responsive */
 @media (max-width: 900px) {.card {grid-template-columns: repeat(2, 1fr);}}
-@media (max-width: 500px) {body {padding: 30px 20px 90px;} .nav {grid-gap: 0;} .nav div {flex-direction: column;} .nav div .bi {font-size: 1.3rem;} .nav div .pc {display: none;} .nav div .mobile {display: inline-block; font-size: 0.7rem;} .card {grid-template-columns: repeat(1, 1fr); margin: 0 auto;} .menu-sheet-box {max-width: 100%;}}
+@media (max-width: 500px) {body {padding: 30px 20px 90px;} .nav {grid-gap: 0;} .nav div {flex-direction: column;} .nav div .bi {font-size: 1.3rem;} .nav div .pc {display: none;} .nav div .mobile {display: inline-block; font-size: 0.7rem;} .hero {margin: 0 0 140px;} .card {grid-template-columns: repeat(1, 1fr); margin: 0 auto;} .card .card-box {position: relative; margin-top: -115px;} .menu-sheet-box {max-width: 100%;}}
