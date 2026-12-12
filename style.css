@@ -69,12 +69,12 @@ h1, h2, h3, p {margin: 0;}
 .menu-sheet-box .modal-header {margin-bottom: 12px;}
 .menu-sheet-box .modal-header h2 {font-size: 1.15rem; font-weight: 700; padding-right: 12px;}
 .menu-card-preview {margin-bottom: 6px;}
-.menu-card-preview .card-box {max-width: 100%; background: #fff; border: 1px solid #bbb; border-radius: 15px; padding: 18px 15px 16px; cursor: pointer; transition: border-color 0.2s ease;}
+.menu-card-preview .card-box {max-width: 100%; background: #f4ce14; border-radius: 15px; padding: 18px 15px 16px; cursor: pointer; transition: border-color 0.2s ease;}
 .menu-card-preview .card-box:hover {border-color: #111;}
 .menu-card-preview .card-box .name {text-transform: uppercase; font-weight: bold; margin: 0 0 2px;}
 .menu-card-preview .card-box .category {font-size: 0.8rem; margin: 0 0 18px;}
 .menu-card-preview .card-box .barcode-wrap {display: flex; flex-direction: column; align-items: flex-end;}
-.menu-card-preview .card-box svg.code {display: block; max-width: 100%; height: auto; background: #fff; padding: 5px 0 0;}
+.menu-card-preview .card-box svg.code {display: block; max-width: 100%; height: auto; background: #fff; padding: 10px 10px 9px; border-radius: 10px;}
 .menu-card-preview .card-box .number-fallback {font-size: 1.2rem; text-align: right; margin-top: 4px;}
 .menu-list {display: flex; flex-direction: column;}
 .menu-action-btn {width: 100%; background: none; color: #111; font-weight: bold; font-size: 0.9rem; padding: 15px 0; border-bottom: 1px dashed #bbb; display: flex; align-items: center; justify-content: flex-start; gap: 10px; text-align: left; transition: opacity 0.2s, background 0.2s;}
